@@ -8,6 +8,9 @@ Browser -> Flask container (port 5000) -> MySQL container
 
 When it works, the page at `http://localhost:5000` shows **"Connected to MySQL successfully!"**
 
+<Flask app connected to MySQL="https://github.com/user-attachments/assets/5484a3e0-bbf2-4052-888a-2f14ff92f84a" />
+
+
 ## Project structure
 
 ```
